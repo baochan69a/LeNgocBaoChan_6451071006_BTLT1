@@ -1,0 +1,15 @@
+void main() {
+
+  print("6451071006");
+
+  List a = [1,1,2,3,5,8,13,21,34];
+
+  for (var i in a) {
+
+    if (i < 5) {
+      print(i);
+    }
+
+  }
+
+}
